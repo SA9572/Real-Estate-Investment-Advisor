@@ -1,0 +1,75 @@
+<!-- app/templates/results.html -->
+{% extends "base.html" %} {% block title %}Results — Real Estate Investment
+Advisor{% endblock %} {% block content %}
+<h2>Prediction Results</h2>
+
+<div class="card mb-3">
+  <div class="card-body">
+    <h5 class="card-title">Input Summary</h5>
+    <pre>{{ input | tojson(indent=2) }}</pre>
+  </div>
+</div>
+
+<div class="row mb-3">
+  <div class="col-md-6">
+    <div class="card mb-3">
+      <div class="card-body">
+        <h5 class="card-title">Investment Recommendation</h5>
+        {% if result.error %}
+        <div class="alert alert-danger">{{ result.error }}</div>
+        {% else %}
+        <p>
+          <strong>Good Investment:</strong>
+          {% if result.good_investment == 1 %}
+          <span class="badge bg-success">YES</span>
+          {% else %}
+          <span class="badge bg-secondary">NO</span>
+          {% endif %}
+        </p>
+
+        <p>
+          <strong>Confidence:</strong>
+          {% if result.good_investment_proba is not none %} {{
+          (result.good_investment_proba * 100) | round(1) }}% {% else %} N/A {%
+          endif %}
+        </p>
+
+        <p>
+          <strong>Estimated Price after 5 years:</strong>
+          {% if result.future_price_5y %} {{ result.future_price_5y | round(2)
+          }} {% else %} N/A {% endif %} (same unit as training target)
+        </p>
+
+        {% if result.top_feature_importances %}
+        <h6>Top Feature Importances</h6>
+        <ul>
+          {% for k, v in result.top_feature_importances.items() %}
+          <li>{{ k }}: {{ v | round(4) }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %} {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <h5>Visual Insights</h5>
+    {% if plots %}
+    <div class="gallery">
+      {% for p in plots %}
+      <div class="mb-3">
+        <img src="{{ p }}" class="img-fluid border" alt="plot" />
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p>No visual plots available. Run Explore to generate EDA plots.</p>
+    {% endif %}
+  </div>
+</div>
+
+<a class="btn btn-secondary" href="{{ url_for('main.index') }}">Back</a>
+<a class="btn btn-outline-primary" href="{{ url_for('main.explore') }}"
+  >Explore EDA</a
+>
+{% endblock %}

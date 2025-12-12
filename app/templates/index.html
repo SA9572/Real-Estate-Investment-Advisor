@@ -1,0 +1,130 @@
+<!-- app/templates/index.html -->
+{% extends "base.html" %} {% block title %}Home — Real Estate Investment
+Advisor{% endblock %} {% block content %}
+<div class="row">
+  <div class="col-md-7">
+    <h2>Property Input</h2>
+    <p>
+      Enter the property details below. Leave optional fields blank if unknown.
+    </p>
+
+    <form
+      action="{{ url_for('main.predict') }}"
+      method="post"
+      class="needs-validation"
+      novalidate
+    >
+      <div class="mb-3">
+        <label class="form-label">City</label>
+        <input
+          name="City"
+          class="form-control"
+          placeholder="Mumbai, Bengaluru, etc."
+        />
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Price (in Lakhs)</label>
+          <input
+            name="Price_in_Lakhs"
+            type="number"
+            step="0.01"
+            class="form-control"
+          />
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Size (SqFt)</label>
+          <input
+            name="Size_in_SqFt"
+            type="number"
+            step="1"
+            class="form-control"
+          />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <label class="form-label">BHK</label>
+          <input name="BHK" type="number" class="form-control" />
+        </div>
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Year Built</label>
+          <input name="Year_Built" type="number" class="form-control" />
+        </div>
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Property Type</label>
+          <input
+            name="Property_Type"
+            class="form-control"
+            placeholder="Apartment / Villa / Plot"
+          />
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Amenities (comma separated)</label>
+        <input
+          name="Amenities"
+          class="form-control"
+          placeholder="Gym,Pool,Park"
+        />
+      </div>
+
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Nearby Schools</label>
+          <input name="Nearby_Schools" type="number" class="form-control" />
+        </div>
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Nearby Hospitals</label>
+          <input name="Nearby_Hospitals" type="number" class="form-control" />
+        </div>
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Parking</label>
+          <input name="Parking" class="form-control" placeholder="Yes/No" />
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Security</label>
+        <input
+          name="Security"
+          class="form-control"
+          placeholder="Yes/No/Gated"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Availability Status</label>
+        <input
+          name="Availability_Status"
+          class="form-control"
+          placeholder="Ready to move / Under construction"
+        />
+      </div>
+
+      <button type="submit" class="btn btn-primary">Get Recommendation</button>
+    </form>
+  </div>
+
+  <div class="col-md-5">
+    <h4>Quick actions</h4>
+    <ul>
+      <li>
+        <a href="{{ url_for('main.explore') }}">Explore EDA visualizations</a>
+      </li>
+      <li><a href="{{ url_for('main.index') }}">Re-run prediction</a></li>
+    </ul>
+
+    <hr />
+
+    <h5>Notes</h5>
+    <p>
+      This demo app uses saved model pipelines to predict whether a property is
+      a good investment and estimate price after 5 years.
+    </p>
+  </div>
+</div>
+{% endblock %}

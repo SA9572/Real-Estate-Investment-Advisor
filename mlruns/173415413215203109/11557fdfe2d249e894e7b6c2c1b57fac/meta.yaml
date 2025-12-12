@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/173415413215203109/11557fdfe2d249e894e7b6c2c1b57fac/artifacts
+end_time: 1765481853397
+entry_point_name: ''
+experiment_id: '173415413215203109'
+lifecycle_stage: active
+run_id: 11557fdfe2d249e894e7b6c2c1b57fac
+run_name: rf_classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765481814710
+status: 4
+tags: []
+user_id: LENOVO

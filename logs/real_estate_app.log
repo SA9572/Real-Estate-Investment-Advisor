@@ -1,0 +1,794 @@
+2025-12-09 15:02:54 [INFO] [__main__] Logger initialized successfully for debugging.
+2025-12-09 15:06:29 [INFO] [__main__] Running basic io_utils self-test...
+2025-12-09 15:06:29 [INFO] [__main__] Saved JSON to: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.json
+2025-12-09 15:06:29 [INFO] [__main__] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.json
+2025-12-09 15:06:29 [INFO] [__main__] Saved pickle object to: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.pkl
+2025-12-09 15:06:29 [INFO] [__main__] Loaded pickle object from: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.pkl
+2025-12-09 15:06:29 [INFO] [__main__] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.csv (rows=3, cols=2)
+2025-12-09 15:06:29 [INFO] [__main__] Loaded DataFrame from CSV: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.csv (rows=3, cols=2)
+2025-12-09 15:06:29 [INFO] [__main__] io_utils self-test completed successfully.
+2025-12-09 15:09:04 [INFO] [__main__] Logger initialized successfully for self-test.
+2025-12-09 15:14:08 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:14:08 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:18:04 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:18:04 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:18:29 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:18:29 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:34:05 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:34:05 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:48:12 [INFO] [__main__] Running io_utils self-test...
+2025-12-09 15:48:12 [INFO] [__main__] Saved JSON to: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.json
+2025-12-09 15:48:12 [INFO] [__main__] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.json
+2025-12-09 15:48:12 [INFO] [__main__] Saved pickle object to: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.pkl
+2025-12-09 15:48:12 [INFO] [__main__] Loaded pickle object from: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.pkl
+2025-12-09 15:48:12 [INFO] [__main__] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.csv (rows=3, cols=2)
+2025-12-09 15:48:12 [INFO] [__main__] Loaded DataFrame from CSV: F:\real_estate_investment_advisor\artifacts\io_utils_test\test.csv (rows=3, cols=2)
+2025-12-09 15:48:12 [INFO] [__main__] io_utils self-test completed successfully.
+2025-12-09 15:48:25 [INFO] [__main__] Starting preprocess.py self-test...
+2025-12-09 15:48:25 [INFO] [__main__] Running full preprocessing pipeline on RAW dataset.
+2025-12-09 15:48:25 [INFO] [src.data.load_data] Loading RAW dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-09 15:48:26 [INFO] [src.utils.io_utils] Loaded DataFrame from CSV: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv (rows=250000, cols=23)
+2025-12-09 15:48:26 [INFO] [src.data.load_data] RAW dataset loaded: shape=(250000, 23)
+2025-12-09 15:48:26 [INFO] [__main__] Starting raw DataFrame preprocessing pipeline.
+2025-12-09 15:48:26 [INFO] [__main__] Initial shape: 250000 rows, 23 columns.
+2025-12-09 15:48:26 [INFO] [__main__] Removed 0 duplicate rows (before=250000, after=250000).
+2025-12-09 15:48:26 [INFO] [__main__] Attempting numeric conversion for 12 object columns.
+2025-12-09 15:48:30 [INFO] [__main__] No missing values found BEFORE imputation.
+2025-12-09 15:48:30 [INFO] [__main__] Imputing missing values for 11 numeric and 12 categorical columns.
+2025-12-09 15:48:30 [INFO] [__main__] All missing values have been imputed.
+2025-12-09 15:48:30 [INFO] [__main__] Finished preprocessing. Final shape: 250000 rows, 23 columns.
+2025-12-09 15:48:32 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_processed.csv (rows=250000, cols=23)
+2025-12-09 15:48:32 [INFO] [__main__] Processed dataset saved to: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 15:48:32 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv (rows=23, cols=3)
+2025-12-09 15:48:32 [INFO] [__main__] Missing values summary saved to: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv
+2025-12-09 15:48:32 [INFO] [__main__] Preprocessing self-test completed successfully.
+2025-12-09 15:48:32 [INFO] [__main__] Processed dataset shape: (250000, 23)
+2025-12-09 15:49:09 [INFO] [__main__] Running load_data self-test...
+2025-12-09 15:49:09 [INFO] [__main__] Loading RAW dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-09 15:49:09 [INFO] [__main__] Loading dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-09 15:49:10 [INFO] [__main__] Dataset loaded from F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv: shape=(250000, 23)
+2025-12-09 15:49:10 [INFO] [__main__] RAW dataset loaded: shape=(250000, 23)
+2025-12-09 15:49:10 [INFO] [__main__] RAW head:
+ ID       State     City     Locality     Property_Type  BHK  Size_in_SqFt  Price_in_Lakhs  Price_per_SqFt  Year_Built Furnished_Status  Floor_No  Total_Floors  Age_of_Property  Nearby_Schools  Nearby_Hospitals Public_Transport_Accessibility Parking_Space Security                                Amenities Facing Owner_Type Availability_Status
+  1  Tamil Nadu  Chennai  Locality_84         Apartment    1          4740          489.76            0.10        1990        Furnished        22             1               35              10                 3                           High            No       No Playground, Gym, Garden, Pool, Clubhouse   West      Owner       Ready_to_Move
+  2 Maharashtra     Pune Locality_490 Independent House    3          2364          195.52            0.08        2008      Unfurnished        21            20               17               8                 1                            Low            No      Yes Playground, Clubhouse, Pool, Gym, Garden  North    Builder  Under_Construction
+  3      Punjab Ludhiana Locality_167         Apartment    2          3642          183.79            0.05        1997   Semi-furnished        19            27               28               9                 8                            Low           Yes       No         Clubhouse, Pool, Playground, Gym  South     Broker       Ready_to_Move
+  4   Rajasthan  Jodhpur Locality_393 Independent House    2          2741          300.29            0.11        1991        Furnished        21            26               34               5                 7                           High           Yes      Yes Playground, Clubhouse, Gym, Pool, Garden  North    Builder       Ready_to_Move
+  5   Rajasthan   Jaipur Locality_466             Villa    4          4823          182.90            0.04        2002   Semi-furnished         3             2               23               4                 9                            Low            No      Yes Playground, Garden, Gym, Pool, Clubhouse   East    Builder       Ready_to_Move
+2025-12-09 15:49:10 [INFO] [__main__] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 15:49:10 [INFO] [__main__] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 15:49:11 [INFO] [__main__] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-09 15:49:11 [INFO] [__main__] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-09 15:49:11 [INFO] [__main__] PROCESSED head:
+ ID       State     City     Locality     Property_Type  BHK  Size_in_SqFt  Price_in_Lakhs  Price_per_SqFt  Year_Built Furnished_Status  Floor_No  Total_Floors  Age_of_Property  Nearby_Schools  Nearby_Hospitals Public_Transport_Accessibility Parking_Space Security                                Amenities Facing Owner_Type Availability_Status
+  1  Tamil Nadu  Chennai  Locality_84         Apartment    1          4740          489.76            0.10        1990        Furnished        22             1               35              10                 3                           High            No       No Playground, Gym, Garden, Pool, Clubhouse   West      Owner       Ready_to_Move
+  2 Maharashtra     Pune Locality_490 Independent House    3          2364          195.52            0.08        2008      Unfurnished        21            20               17               8                 1                            Low            No      Yes Playground, Clubhouse, Pool, Gym, Garden  North    Builder  Under_Construction
+  3      Punjab Ludhiana Locality_167         Apartment    2          3642          183.79            0.05        1997   Semi-furnished        19            27               28               9                 8                            Low           Yes       No         Clubhouse, Pool, Playground, Gym  South     Broker       Ready_to_Move
+  4   Rajasthan  Jodhpur Locality_393 Independent House    2          2741          300.29            0.11        1991        Furnished        21            26               34               5                 7                           High           Yes      Yes Playground, Clubhouse, Gym, Pool, Garden  North    Builder       Ready_to_Move
+  5   Rajasthan   Jaipur Locality_466             Villa    4          4823          182.90            0.04        2002   Semi-furnished         3             2               23               4                 9                            Low            No      Yes Playground, Garden, Gym, Pool, Clubhouse   East    Builder       Ready_to_Move
+2025-12-09 15:49:11 [INFO] [__main__] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 15:49:11 [INFO] [__main__] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 15:49:12 [INFO] [__main__] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 15:49:12 [INFO] [__main__] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 15:49:12 [INFO] [__main__] PROCESSED+TARGETS head:
+ ID       State     City     Locality     Property_Type  BHK  Size_in_SqFt  Price_in_Lakhs  Price_per_SqFt  Year_Built Furnished_Status  Floor_No  Total_Floors  Age_of_Property  Nearby_Schools  Nearby_Hospitals Public_Transport_Accessibility Parking_Space Security                                Amenities Facing Owner_Type Availability_Status  Amenity_Count  Infra_Score  Annual_Growth_Rate  Future_Price_5Y  Undervalued  Investment_Score  Good_Investment
+  1  Tamil Nadu  Chennai  Locality_84         Apartment    1          4740          489.76            0.10        1990        Furnished        22             1               35              10                 3                           High            No       No Playground, Gym, Garden, Pool, Clubhouse   West      Owner       Ready_to_Move              5          6.5                0.09       753.556468        False                 2                0
+  2 Maharashtra     Pune Locality_490 Independent House    3          2364          195.52            0.08        2008      Unfurnished        21            20               17               8                 1                            Low            No      Yes Playground, Clubhouse, Pool, Gym, Garden  North    Builder  Under_Construction              5          4.5                0.09       300.831756         True                 2                1
+  3      Punjab Ludhiana Locality_167         Apartment    2          3642          183.79            0.05        1997   Semi-furnished        19            27               28               9                 8                            Low           Yes       No         Clubhouse, Pool, Playground, Gym  South     Broker       Ready_to_Move              4          8.5                0.06       245.952479         True                 3                1
+  4   Rajasthan  Jodhpur Locality_393 Independent House    2          2741          300.29            0.11        1991        Furnished        21            26               34               5                 7                           High           Yes      Yes Playground, Clubhouse, Gym, Pool, Garden  North    Builder       Ready_to_Move              5          6.0                0.06       401.855759        False                 4                0
+  5   Rajasthan   Jaipur Locality_466             Villa    4          4823          182.90            0.04        2002   Semi-furnished         3             2               23               4                 9                            Low            No      Yes Playground, Garden, Gym, Pool, Clubhouse   East    Builder       Ready_to_Move              5          6.5                0.08       268.740105         True                 4                1
+2025-12-09 15:49:12 [INFO] [__main__] load_data self-test completed.
+2025-12-09 15:49:31 [INFO] [__main__] Logger initialized successfully for debugging.
+2025-12-09 15:49:52 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:49:52 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:52:34 [INFO] [__main__] Running mlflow_utils self-test...
+2025-12-09 15:52:34 [INFO] [__main__] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 15:52:34 [INFO] [__main__] MLflow experiment set to: RealEstate_GoodInvestment_Classification
+2025-12-09 15:52:34 [INFO] [__main__] Starting MLflow run: mlflow_utils_self_test in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 15:52:36 [INFO] [__main__] Finished MLflow run: c41fa46e36c94b31ba5bc43767fb4f07
+2025-12-09 15:52:36 [INFO] [__main__] mlflow_utils self-test completed.
+2025-12-09 15:55:39 [INFO] [__main__] Running split_data self-test...
+2025-12-09 15:55:39 [INFO] [__main__] Starting data split pipeline using processed-with-targets dataset.
+2025-12-09 15:55:39 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 15:55:39 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 15:55:40 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 15:55:40 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 15:55:40 [INFO] [__main__] Loaded processed-with-targets dataset: shape=(250000, 30)
+2025-12-09 15:55:40 [INFO] [__main__] Splitting DataFrame into train/test with test_size=0.2, random_state=42, stratify_col='Good_Investment'
+2025-12-09 15:55:40 [INFO] [__main__] Using column 'Good_Investment' for stratified split.
+2025-12-09 15:55:40 [INFO] [__main__] Split completed. Train shape=(200000, 30), Test shape=(50000, 30)
+2025-12-09 15:55:42 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\train.csv (rows=200000, cols=30)
+2025-12-09 15:55:42 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\test.csv (rows=50000, cols=30)
+2025-12-09 15:55:42 [INFO] [__main__] Train set saved to: F:\real_estate_investment_advisor\data\interim\train.csv
+2025-12-09 15:55:42 [INFO] [__main__] Test set saved to: F:\real_estate_investment_advisor\data\interim\test.csv
+2025-12-09 15:55:42 [INFO] [__main__] Data split self-test completed. Train shape=(200000, 30), Test shape=(50000, 30)
+2025-12-09 16:02:13 [INFO] [__main__] Running build_features self-test...
+2025-12-09 16:02:13 [INFO] [__main__] Running feature engineering orchestration on processed dataset.
+2025-12-09 16:02:13 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 16:02:13 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 16:02:13 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-09 16:02:13 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-09 16:02:13 [INFO] [__main__] Loaded processed dataset for feature engineering: shape=(250000, 23)
+2025-12-09 16:02:13 [INFO] [__main__] Starting feature engineering pipeline on DataFrame.
+2025-12-09 16:02:13 [INFO] [__main__] Initial shape: 250000 rows, 23 columns.
+2025-12-09 16:02:13 [INFO] [__main__] 'Price_per_SqFt' already exists. Skipping creation.
+2025-12-09 16:02:14 [INFO] [__main__] Creating 'Amenity_Count' from 'Amenities' column.
+2025-12-09 16:02:14 [INFO] [__main__] Creating 'Infra_Score' from 'Nearby_Schools' and 'Nearby_Hospitals'.
+2025-12-09 16:02:14 [INFO] [__main__] 'Age_of_Property' already exists. Skipping creation.
+2025-12-09 16:02:14 [INFO] [__main__] Feature engineering completed. Final shape: 250000 rows, 25 columns.
+2025-12-09 16:02:14 [INFO] [__main__] Feature engineering self-test completed. Resulting shape: (250000, 25), columns: ['ID', 'State', 'City', 'Locality', 'Property_Type', 'BHK', 'Size_in_SqFt', 'Price_in_Lakhs', 'Price_per_SqFt', 'Year_Built', 'Furnished_Status', 'Floor_No', 'Total_Floors', 'Age_of_Property', 'Nearby_Schools', 'Nearby_Hospitals', 'Public_Transport_Accessibility', 'Parking_Space', 'Security', 'Amenities', 'Facing', 'Owner_Type', 'Availability_Status', 'Amenity_Count', 'Infra_Score']
+2025-12-09 16:10:33 [INFO] [__main__] Running target_engineering self-test...
+2025-12-09 16:10:33 [INFO] [__main__] Running full feature + target engineering pipeline.
+2025-12-09 16:10:33 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 16:10:33 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-09 16:10:34 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-09 16:10:34 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-09 16:10:34 [INFO] [__main__] Loaded processed dataset for target engineering: shape=(250000, 23)
+2025-12-09 16:10:34 [INFO] [src.features.build_features] Starting feature engineering pipeline on DataFrame.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] Initial shape: 250000 rows, 23 columns.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] 'Price_per_SqFt' already exists. Skipping creation.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] Creating 'Amenity_Count' from 'Amenities' column.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] Creating 'Infra_Score' from 'Nearby_Schools' and 'Nearby_Hospitals'.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] 'Age_of_Property' already exists. Skipping creation.
+2025-12-09 16:10:34 [INFO] [src.features.build_features] Feature engineering completed. Final shape: 250000 rows, 25 columns.
+2025-12-09 16:10:34 [INFO] [__main__] Feature engineering completed for target pipeline: shape=(250000, 25)
+2025-12-09 16:10:34 [INFO] [__main__] Starting target engineering pipeline on DataFrame.
+2025-12-09 16:10:34 [INFO] [__main__] Initial shape: 250000 rows, 25 columns.
+2025-12-09 16:10:34 [INFO] [__main__] Creating regression target 'Future_Price_5Y' using price_col='Price_in_Lakhs', city_col='City', property_type_col='Property_Type'.
+2025-12-09 16:10:36 [INFO] [__main__] Creating 'Undervalued' flag for Good_Investment target.
+2025-12-09 16:10:37 [INFO] [__main__] Creating 'Good_Investment' label based on undervaluation and score.
+2025-12-09 16:10:37 [INFO] [__main__] Target engineering completed. Final shape: 250000 rows, 30 columns.
+2025-12-09 16:10:37 [INFO] [__main__] Target engineering completed for pipeline: shape=(250000, 30)
+2025-12-09 16:10:39 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv (rows=250000, cols=30)
+2025-12-09 16:10:39 [INFO] [__main__] Dataset with targets saved to: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:10:39 [INFO] [__main__] Target engineering self-test completed. Resulting shape: (250000, 30), columns: ['ID', 'State', 'City', 'Locality', 'Property_Type', 'BHK', 'Size_in_SqFt', 'Price_in_Lakhs', 'Price_per_SqFt', 'Year_Built', 'Furnished_Status', 'Floor_No', 'Total_Floors', 'Age_of_Property', 'Nearby_Schools', 'Nearby_Hospitals', 'Public_Transport_Accessibility', 'Parking_Space', 'Security', 'Amenities', 'Facing', 'Owner_Type', 'Availability_Status', 'Amenity_Count', 'Infra_Score', 'Annual_Growth_Rate', 'Future_Price_5Y', 'Undervalued', 'Investment_Score', 'Good_Investment']
+2025-12-09 16:15:00 [INFO] [__main__] Running train_classifier self-test...
+2025-12-09 16:15:00 [INFO] [__main__] Starting training process for Good_Investment classifier.
+2025-12-09 16:15:00 [INFO] [__main__] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:15:00 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:15:00 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:15:01 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 16:15:01 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 16:15:01 [INFO] [__main__] Dataset with targets ready: shape=(250000, 30)
+2025-12-09 16:15:01 [INFO] [__main__] Prepared features and target for classification. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-09 16:15:02 [INFO] [__main__] Train/test split completed. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-09 16:15:02 [INFO] [__main__] Building preprocessor. Numeric features=13, Categorical features=12
+2025-12-09 16:15:14 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 16:15:14 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_GoodInvestment_Classification
+2025-12-09 16:15:14 [INFO] [__main__] Training classification model: log_reg
+2025-12-09 16:15:14 [INFO] [src.utils.mlflow_utils] Starting MLflow run: log_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 16:15:48 [INFO] [__main__] Classification metrics:
+2025-12-09 16:15:48 [INFO] [__main__]   accuracy: 0.8966
+2025-12-09 16:15:48 [INFO] [__main__]   precision: 0.8640
+2025-12-09 16:15:48 [INFO] [__main__]   recall: 0.8720
+2025-12-09 16:15:48 [INFO] [__main__]   f1: 0.8679
+2025-12-09 16:15:48 [INFO] [__main__]   roc_auc: 0.9667
+2025-12-09 16:15:48 [INFO] [__main__] Classification report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.91      0.91     30507
+           1       0.86      0.87      0.87     19493
+
+    accuracy                           0.90     50000
+   macro avg       0.89      0.89      0.89     50000
+weighted avg       0.90      0.90      0.90     50000
+
+2025-12-09 16:15:59 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-09 16:15:59 [INFO] [__main__] Completed MLflow run for model: log_reg (run_id=0dda00aea82f49bfaf49c9ba0ee6780c)
+2025-12-09 16:15:59 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 0dda00aea82f49bfaf49c9ba0ee6780c
+2025-12-09 16:15:59 [INFO] [__main__] Training classification model: rf_classifier
+2025-12-09 16:15:59 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_classifier in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 16:19:12 [INFO] [__main__] Classification metrics:
+2025-12-09 16:19:12 [INFO] [__main__]   accuracy: 0.9985
+2025-12-09 16:19:12 [INFO] [__main__]   precision: 1.0000
+2025-12-09 16:19:12 [INFO] [__main__]   recall: 0.9962
+2025-12-09 16:19:12 [INFO] [__main__]   f1: 0.9981
+2025-12-09 16:19:12 [INFO] [__main__]   roc_auc: 0.9999
+2025-12-09 16:19:12 [INFO] [__main__] Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     30507
+           1       1.00      1.00      1.00     19493
+
+    accuracy                           1.00     50000
+   macro avg       1.00      1.00      1.00     50000
+weighted avg       1.00      1.00      1.00     50000
+
+2025-12-09 16:19:21 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-09 16:19:21 [INFO] [__main__] Completed MLflow run for model: rf_classifier (run_id=02cb2a7e01c8418599c19f0bb9bdf27b)
+2025-12-09 16:19:21 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 02cb2a7e01c8418599c19f0bb9bdf27b
+2025-12-09 16:19:21 [INFO] [__main__] Best classification model: rf_classifier (run_id=02cb2a7e01c8418599c19f0bb9bdf27b)
+2025-12-09 16:19:21 [INFO] [__main__] Best model metrics:
+model_name                       rf_classifier
+run_id        02cb2a7e01c8418599c19f0bb9bdf27b
+accuracy                               0.99852
+precision                                  1.0
+recall                                0.996204
+f1                                    0.998098
+roc_auc                               0.999944
+2025-12-09 16:24:46 [INFO] [__main__] Best classifier pipeline refitted on full dataset.
+2025-12-09 16:24:46 [INFO] [__main__] Saved best classifier pipeline to: F:\real_estate_investment_advisor\artifacts\models\classifier_good_investment.pkl
+2025-12-09 16:24:47 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\metrics_summary.json
+2025-12-09 16:24:47 [INFO] [__main__] Classification metrics summary saved to: F:\real_estate_investment_advisor\artifacts\reports\metrics_summary.json
+2025-12-09 16:24:47 [INFO] [__main__] train_classifier self-test completed. Best model: rf_classifier (run_id=02cb2a7e01c8418599c19f0bb9bdf27b)
+2025-12-09 16:28:36 [INFO] [__main__] Running train_regressor self-test...
+2025-12-09 16:28:36 [INFO] [__main__] Starting training process for Future_Price_5Y regressor.
+2025-12-09 16:28:36 [INFO] [__main__] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:28:36 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:28:36 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:28:37 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 16:28:37 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 16:28:37 [INFO] [__main__] Dataset with targets ready for regression: shape=(250000, 30)
+2025-12-09 16:28:38 [INFO] [__main__] Prepared features and target for regression. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-09 16:28:38 [INFO] [__main__] Train/test split completed for regression. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-09 16:28:38 [INFO] [__main__] Building preprocessor for regression. Numeric features=13, Categorical features=12
+2025-12-09 16:28:42 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 16:28:43 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_FuturePrice_Regression
+2025-12-09 16:28:43 [INFO] [__main__] Training regression model: lin_reg
+2025-12-09 16:28:43 [INFO] [src.utils.mlflow_utils] Starting MLflow run: lin_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 16:29:10 [INFO] [src.utils.mlflow_utils] Finished MLflow run: c3cfa8d1462547e488b640eb3828b5d7
+2025-12-09 16:29:10 [ERROR] [__main__] train_regressor self-test failed: got an unexpected keyword argument 'squared'
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\models\train_regressor.py", line 412, in <module>
+    pipeline, best_info = train_and_select_best_regressor(save_metrics_summary=True)
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\real_estate_investment_advisor\src\models\train_regressor.py", line 322, in train_and_select_best_regressor
+    metrics = evaluate_regression(
+        y_true=y_test,
+        y_pred=y_pred,
+        verbose=True,
+    )
+  File "F:\real_estate_investment_advisor\src\models\train_regressor.py", line 96, in evaluate_regression
+    rmse = mean_squared_error(y_true, y_pred, squared=False)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 196, in wrapper
+    params = func_sig.bind(*args, **kwargs)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\inspect.py", line 3295, in bind
+    return self._bind(args, kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\inspect.py", line 3284, in _bind
+    raise TypeError(
+        'got an unexpected keyword argument {arg!r}'.format(
+            arg=next(iter(kwargs))))
+TypeError: got an unexpected keyword argument 'squared'
+2025-12-09 16:34:02 [INFO] [__main__] Running train_regressor self-test...
+2025-12-09 16:34:02 [INFO] [__main__] Starting training process for Future_Price_5Y regressor.
+2025-12-09 16:34:02 [INFO] [__main__] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:34:02 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:34:02 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 16:34:04 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 16:34:04 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 16:34:04 [INFO] [__main__] Dataset with targets ready for regression: shape=(250000, 30)
+2025-12-09 16:34:04 [INFO] [__main__] Prepared features and target for regression. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-09 16:34:05 [INFO] [__main__] Train/test split completed for regression. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-09 16:34:05 [INFO] [__main__] Building preprocessor for regression. Numeric features=13, Categorical features=12
+2025-12-09 16:34:09 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 16:34:10 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_FuturePrice_Regression
+2025-12-09 16:34:10 [INFO] [__main__] Training regression model: lin_reg
+2025-12-09 16:34:10 [INFO] [src.utils.mlflow_utils] Starting MLflow run: lin_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 16:34:46 [INFO] [__main__] Regression metrics:
+2025-12-09 16:34:46 [INFO] [__main__]   mae: 7.6747
+2025-12-09 16:34:46 [INFO] [__main__]   rmse: 10.7679
+2025-12-09 16:34:46 [INFO] [__main__]   r2: 0.9970
+2025-12-09 16:35:06 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-09 16:35:06 [INFO] [__main__] Completed MLflow run for model: lin_reg (run_id=82e7d522a8f2466f858831cee0fcd602)
+2025-12-09 16:35:06 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 82e7d522a8f2466f858831cee0fcd602
+2025-12-09 16:35:06 [INFO] [__main__] Training regression model: rf_regressor
+2025-12-09 16:35:06 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_regressor in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 19:32:18 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 13f103663c2a40cca4064eee5b37277c
+2025-12-09 19:32:52 [INFO] [__main__] Running train_regressor self-test...
+2025-12-09 19:32:52 [INFO] [__main__] Starting training process for Future_Price_5Y regressor.
+2025-12-09 19:32:52 [INFO] [__main__] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 19:32:52 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 19:32:52 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-09 19:32:53 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-09 19:32:53 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-09 19:32:53 [INFO] [__main__] Dataset with targets ready for regression: shape=(250000, 30)
+2025-12-09 19:32:53 [INFO] [__main__] Prepared features and target for regression. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-09 19:32:53 [INFO] [__main__] Train/test split completed for regression. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-09 19:32:53 [INFO] [__main__] Building preprocessor for regression. Numeric features=13, Categorical features=12
+2025-12-09 19:33:02 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-09 19:33:02 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_FuturePrice_Regression
+2025-12-09 19:33:02 [INFO] [__main__] Training regression model: lin_reg
+2025-12-09 19:33:02 [INFO] [src.utils.mlflow_utils] Starting MLflow run: lin_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-09 19:33:30 [INFO] [__main__] Regression metrics:
+2025-12-09 19:33:30 [INFO] [__main__]   mae: 7.6747
+2025-12-09 19:33:30 [INFO] [__main__]   rmse: 10.7679
+2025-12-09 19:33:30 [INFO] [__main__]   r2: 0.9970
+2025-12-09 19:33:40 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-09 19:33:40 [INFO] [__main__] Completed MLflow run for model: lin_reg (run_id=e2f4550c6b994f6b96fe81a0697d2f27)
+2025-12-09 19:33:40 [INFO] [src.utils.mlflow_utils] Finished MLflow run: e2f4550c6b994f6b96fe81a0697d2f27
+2025-12-09 19:33:40 [INFO] [__main__] Training regression model: rf_regressor
+2025-12-09 19:33:40 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_regressor in experiment: RealEstate_GoodInvestment_Classification
+2025-12-10 22:39:57 [INFO] [__main__] Running train_regressor self-test...
+2025-12-10 22:39:57 [INFO] [__main__] Starting training process for Future_Price_5Y regressor.
+2025-12-10 22:39:57 [INFO] [__main__] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-10 22:39:57 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-10 22:39:57 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-10 22:39:59 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-10 22:39:59 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-10 22:39:59 [INFO] [__main__] Dataset with targets ready for regression: shape=(250000, 30)
+2025-12-10 22:39:59 [INFO] [__main__] Prepared features and target for regression. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-10 22:39:59 [INFO] [__main__] Train/test split completed for regression. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-10 22:39:59 [INFO] [__main__] Building preprocessor for regression. Numeric features=13, Categorical features=12
+2025-12-10 22:40:03 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-10 22:40:03 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_FuturePrice_Regression
+2025-12-10 22:40:03 [INFO] [__main__] Training regression model: lin_reg
+2025-12-10 22:40:03 [INFO] [src.utils.mlflow_utils] Starting MLflow run: lin_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-10 22:40:30 [INFO] [__main__] Regression metrics:
+2025-12-10 22:40:30 [INFO] [__main__]   mae: 7.6747
+2025-12-10 22:40:30 [INFO] [__main__]   rmse: 10.7679
+2025-12-10 22:40:30 [INFO] [__main__]   r2: 0.9970
+2025-12-10 22:40:52 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-10 22:40:52 [INFO] [__main__] Completed MLflow run for model: lin_reg (run_id=0e7b0e831ed4445ab2caf7a2c321e11d)
+2025-12-10 22:40:52 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 0e7b0e831ed4445ab2caf7a2c321e11d
+2025-12-10 22:40:52 [INFO] [__main__] Training regression model: rf_regressor
+2025-12-10 22:40:52 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_regressor in experiment: RealEstate_GoodInvestment_Classification
+2025-12-11 15:19:28 [INFO] [__main__] Running evaluation.py self-test...
+2025-12-11 15:19:28 [INFO] [__main__] Classification metrics -- acc: 0.7500, prec: 1.0000, rec: 0.6000, f1: 0.7500, roc_auc: 1.0000
+2025-12-11 15:19:28 [INFO] [__main__] Classification self-test metrics: {'accuracy': 0.75, 'precision': 1.0, 'recall': 0.6, 'f1': 0.75, 'roc_auc': 1.0, 'support_pos': 5, 'support_neg': 3}
+2025-12-11 15:19:29 [INFO] [__main__] Saved confusion matrix example to: F:\real_estate_investment_advisor\artifacts\reports\confusion_matrix_example.png
+2025-12-11 15:24:44 [INFO] [__main__] Running evaluation.py self-test...
+2025-12-11 15:24:44 [INFO] [__main__] Classification metrics -- acc: 0.7500, prec: 1.0000, rec: 0.6000, f1: 0.7500, roc_auc: 1.0000
+2025-12-11 15:24:44 [INFO] [__main__] Classification self-test metrics: {'accuracy': 0.75, 'precision': 1.0, 'recall': 0.6, 'f1': 0.75, 'roc_auc': 1.0, 'support_pos': 5, 'support_neg': 3}
+2025-12-11 15:24:44 [INFO] [__main__] Saved confusion matrix example to: F:\real_estate_investment_advisor\artifacts\reports\confusion_matrix_example.png
+2025-12-11 15:24:44 [INFO] [__main__] Regression metrics -- mae: 8.0000, rmse: 8.3666, r2: 0.9841
+2025-12-11 15:24:44 [INFO] [__main__] Regression self-test metrics: {'mae': 8.0, 'rmse': 8.366600265340756, 'r2': 0.9840909090909091}
+2025-12-11 15:24:44 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\classification_metrics_summary.json
+2025-12-11 15:24:44 [INFO] [__main__] Saved metrics report to: F:\real_estate_investment_advisor\artifacts\reports\classification_metrics_summary.json
+2025-12-11 15:24:44 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\regression_metrics_summary.json
+2025-12-11 15:24:44 [INFO] [__main__] Saved metrics report to: F:\real_estate_investment_advisor\artifacts\reports\regression_metrics_summary.json
+2025-12-11 15:24:44 [INFO] [__main__] evaluation.py self-test completed.
+2025-12-11 15:29:15 [INFO] [__main__] Local model registry root: F:\real_estate_investment_advisor\artifacts\models
+2025-12-11 15:29:15 [INFO] [__main__] No local models registered under F:\real_estate_investment_advisor\artifacts\models
+2025-12-11 16:46:14 [INFO] [__main__] Running predict.py self-test...
+2025-12-11 16:46:26 [INFO] [src.utils.io_utils] Loaded pickle object from: F:\real_estate_investment_advisor\artifacts\models\classifier_good_investment.pkl
+2025-12-11 16:46:26 [INFO] [__main__] Loaded pipeline from artifact: F:\real_estate_investment_advisor\artifacts\models\classifier_good_investment.pkl
+2025-12-11 16:46:26 [ERROR] [src.utils.io_utils] Failed to load pickle object from: F:\real_estate_investment_advisor\artifacts\models\regressor_future_price_5y.pkl. Error: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\utils\io_utils.py", line 119, in load_pickle
+    obj = joblib.load(file_path)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+        fobj,
+    ...<2 lines>...
+        mmap_mode=validated_mmap_mode,
+    )
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1256, in load
+    dispatch[key[0]](self)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1624, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+                         .format(name, top)) from None
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+2025-12-11 16:46:26 [ERROR] [__main__] Failed to load model from path F:\real_estate_investment_advisor\artifacts\models\regressor_future_price_5y.pkl: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\models\predict.py", line 72, in _load_pipeline_from_artifact
+    model = load_pickle(path)
+  File "F:\real_estate_investment_advisor\src\utils\io_utils.py", line 119, in load_pickle
+    obj = joblib.load(file_path)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+        fobj,
+    ...<2 lines>...
+        mmap_mode=validated_mmap_mode,
+    )
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1256, in load
+    dispatch[key[0]](self)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1624, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+                         .format(name, top)) from None
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+2025-12-11 16:46:26 [ERROR] [__main__] Failed to load regressor from artifact path: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\models\predict.py", line 132, in load_models
+    regressor = _load_pipeline_from_artifact(regressor_path)
+  File "F:\real_estate_investment_advisor\src\models\predict.py", line 72, in _load_pipeline_from_artifact
+    model = load_pickle(path)
+  File "F:\real_estate_investment_advisor\src\utils\io_utils.py", line 119, in load_pickle
+    obj = joblib.load(file_path)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+        fobj,
+    ...<2 lines>...
+        mmap_mode=validated_mmap_mode,
+    )
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1256, in load
+    dispatch[key[0]](self)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 1624, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+                         .format(name, top)) from None
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'F:\\real_estate_investment_advisor\\.venv\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+2025-12-11 16:46:26 [ERROR] [__main__] Classification prediction failed: columns are missing: {'State', 'Parking_Space', 'ID', 'Property_Type', 'Availability_Status', 'Facing', 'Furnished_Status', 'Security', 'Locality', 'Price_per_SqFt', 'Owner_Type', 'Floor_No', 'Infra_Score', 'Total_Floors', 'Amenity_Count', 'Age_of_Property', 'Public_Transport_Accessibility'}
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\models\predict.py", line 276, in predict_batch
+    y_pred = classifier_pipeline.predict(X)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\sklearn\pipeline.py", line 788, in predict
+    Xt = transform.transform(Xt)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "F:\real_estate_investment_advisor\.venv\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1085, in transform
+    raise ValueError(f"columns are missing: {diff}")
+ValueError: columns are missing: {'State', 'Parking_Space', 'ID', 'Property_Type', 'Availability_Status', 'Facing', 'Furnished_Status', 'Security', 'Locality', 'Price_per_SqFt', 'Owner_Type', 'Floor_No', 'Infra_Score', 'Total_Floors', 'Amenity_Count', 'Age_of_Property', 'Public_Transport_Accessibility'}
+2025-12-11 16:46:26 [INFO] [__main__] Prediction result -- good_investment=0 proba=None future_price_5y=None (models: artifact:F:\real_estate_investment_advisor\artifacts\models\classifier_good_investment.pkl, none)
+2025-12-11 16:46:26 [INFO] [__main__] Sample prediction: {'good_investment': 0, 'good_investment_proba': None, 'future_price_5y': None, 'model_used_classifier': 'artifact:F:\\real_estate_investment_advisor\\artifacts\\models\\classifier_good_investment.pkl', 'model_used_regressor': 'none', 'top_feature_importances': {'num__Price_per_SqFt': 0.4754086562277096, 'num__Price_in_Lakhs': 0.17143735632742266, 'num__Size_in_SqFt': 0.08157329753195927, 'num__BHK': 0.03577394056042399, 'num__Infra_Score': 0.022908682585554643, 'cat__Availability_Status_Under_Construction': 0.01522275387557984, 'cat__Security_Yes': 0.014438262692151463, 'cat__Availability_Status_Ready_to_Move': 0.01435923388315701, 'cat__Security_No': 0.013946182215305185, 'cat__Parking_Space_No': 0.013718061782695034}}
+2025-12-11 18:09:20 [INFO] [__main__] Running eda_plots self-test...
+2025-12-11 18:09:20 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 18:09:20 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 18:09:21 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-11 18:09:21 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-11 18:09:21 [ERROR] [__main__] EDA plots self-test failed: 'ArtifactsConfig' object has no attribute 'plots_dir'
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\visualization\eda_plots.py", line 333, in <module>
+    figs.append(plot_price_trend_by_city(df_proc, top_n=8, save=True))
+                ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\real_estate_investment_advisor\src\visualization\eda_plots.py", line 126, in plot_price_trend_by_city
+    _save_fig(fig, f"price_trend_by_city_top{top_n}.png")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\real_estate_investment_advisor\src\visualization\eda_plots.py", line 75, in _save_fig
+    plots_dir = _ensure_plots_dir()
+  File "F:\real_estate_investment_advisor\src\visualization\eda_plots.py", line 69, in _ensure_plots_dir
+    p = settings.artifacts.plots_dir
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ArtifactsConfig' object has no attribute 'plots_dir'
+2025-12-11 18:15:22 [INFO] [__main__] Running eda_plots self-test...
+2025-12-11 18:15:22 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 18:15:22 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 18:15:23 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-11 18:15:23 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-11 18:15:24 [INFO] [__main__] Saved plot to F:\real_estate_investment_advisor\artifacts\plots\price_trend_by_city_top8.png
+2025-12-11 18:15:25 [INFO] [__main__] Saved plot to F:\real_estate_investment_advisor\artifacts\plots\area_vs_price_scatter.png
+2025-12-11 18:15:26 [INFO] [__main__] Saved plot to F:\real_estate_investment_advisor\artifacts\plots\correlation_heatmap.png
+2025-12-11 18:15:26 [WARNING] [__main__] plot_crime_vs_investment_boxplot: Missing crime column Crime_Rate
+2025-12-11 18:15:26 [INFO] [__main__] Saved plot to F:\real_estate_investment_advisor\artifacts\plots\location_price_heatmap_median.png
+2025-12-11 18:15:26 [INFO] [__main__] EDA plots self-test finished. Generated 4 figures.
+2025-12-11 19:22:20 [INFO] [__main__] Running report.py self-test...
+2025-12-11 19:22:20 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 19:22:20 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 19:22:20 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-11 19:22:20 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-11 19:22:21 [WARNING] [src.visualization.eda_plots] plot_crime_vs_investment_boxplot: Missing crime column Crime_Rate
+2025-12-11 19:22:21 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\demo_report_metrics.json
+2025-12-11 19:22:21 [INFO] [__main__] Saved combined metrics to F:\real_estate_investment_advisor\artifacts\reports\demo_report_metrics.json
+2025-12-11 19:22:21 [INFO] [__main__] Generating PDF report at F:\real_estate_investment_advisor\artifacts\reports\Real Estate Investment Advisor Report_20251211T135221Z.pdf
+2025-12-11 19:22:26 [INFO] [__main__] PDF report saved: F:\real_estate_investment_advisor\artifacts\reports\Real Estate Investment Advisor Report_20251211T135221Z.pdf
+2025-12-11 19:22:26 [INFO] [__main__] Generating HTML report at F:\real_estate_investment_advisor\artifacts\reports\Real Estate Investment Advisor Report_20251211T135226Z.html
+2025-12-11 19:22:28 [INFO] [__main__] HTML report saved: F:\real_estate_investment_advisor\artifacts\reports\Real Estate Investment Advisor Report_20251211T135226Z.html
+2025-12-11 19:22:28 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\reports\demo_report_sample.csv (rows=200, cols=23)
+2025-12-11 19:22:28 [INFO] [__main__] Saved sample dataframe to F:\real_estate_investment_advisor\artifacts\reports\demo_report_sample.csv
+2025-12-11 19:22:28 [INFO] [__main__] Report self-test produced outputs: {'pdf': WindowsPath('F:/real_estate_investment_advisor/artifacts/reports/Real Estate Investment Advisor Report_20251211T135221Z.pdf'), 'html': WindowsPath('F:/real_estate_investment_advisor/artifacts/reports/Real Estate Investment Advisor Report_20251211T135226Z.html'), 'sample_csv': WindowsPath('F:/real_estate_investment_advisor/artifacts/reports/demo_report_sample.csv')}
+2025-12-11 20:26:11 [INFO] [__main__] Running training pipeline as script...
+2025-12-11 20:26:11 [INFO] [__main__] Starting training pipeline with config: preprocessing=True, targets=True, split=True, classifier=True, regressor=True, register=True
+2025-12-11 20:26:11 [INFO] [__main__] Step 1/6: Running data preprocessing...
+2025-12-11 20:26:11 [INFO] [src.data.preprocess] Running full preprocessing pipeline on RAW dataset.
+2025-12-11 20:26:11 [INFO] [src.data.load_data] Loading RAW dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-11 20:26:11 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-11 20:26:12 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv: shape=(250000, 23)
+2025-12-11 20:26:12 [INFO] [src.data.load_data] RAW dataset loaded: shape=(250000, 23)
+2025-12-11 20:26:12 [INFO] [src.data.preprocess] Starting raw DataFrame preprocessing pipeline.
+2025-12-11 20:26:12 [INFO] [src.data.preprocess] Initial shape: 250000 rows, 23 columns.
+2025-12-11 20:26:12 [INFO] [src.data.preprocess] Removed 0 duplicate rows (before=250000, after=250000).
+2025-12-11 20:26:12 [INFO] [src.data.preprocess] Attempting numeric conversion for 12 object columns.
+2025-12-11 20:26:16 [INFO] [src.data.preprocess] No missing values found BEFORE imputation.
+2025-12-11 20:26:16 [INFO] [src.data.preprocess] Imputing missing values for 11 numeric and 12 categorical columns.
+2025-12-11 20:26:16 [INFO] [src.data.preprocess] All missing values have been imputed.
+2025-12-11 20:26:16 [INFO] [src.data.preprocess] Finished preprocessing. Final shape: 250000 rows, 23 columns.
+2025-12-11 20:26:18 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_processed.csv (rows=250000, cols=23)
+2025-12-11 20:26:18 [INFO] [src.data.preprocess] Processed dataset saved to: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 20:26:18 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv (rows=23, cols=3)
+2025-12-11 20:26:18 [INFO] [src.data.preprocess] Missing values summary saved to: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv
+2025-12-11 20:26:18 [INFO] [__main__] Step 2/6: Running feature & target engineering...
+2025-12-11 20:26:18 [INFO] [src.features.target_engineering] Running full feature + target engineering pipeline.
+2025-12-11 20:26:18 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 20:26:18 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-11 20:26:18 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-11 20:26:18 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-11 20:26:18 [INFO] [src.features.target_engineering] Loaded processed dataset for target engineering: shape=(250000, 23)
+2025-12-11 20:26:18 [INFO] [src.features.build_features] Starting feature engineering pipeline on DataFrame.
+2025-12-11 20:26:18 [INFO] [src.features.build_features] Initial shape: 250000 rows, 23 columns.
+2025-12-11 20:26:18 [INFO] [src.features.build_features] 'Price_per_SqFt' already exists. Skipping creation.
+2025-12-11 20:26:18 [INFO] [src.features.build_features] Creating 'Amenity_Count' from 'Amenities' column.
+2025-12-11 20:26:19 [INFO] [src.features.build_features] Creating 'Infra_Score' from 'Nearby_Schools' and 'Nearby_Hospitals'.
+2025-12-11 20:26:19 [INFO] [src.features.build_features] 'Age_of_Property' already exists. Skipping creation.
+2025-12-11 20:26:19 [INFO] [src.features.build_features] Feature engineering completed. Final shape: 250000 rows, 25 columns.
+2025-12-11 20:26:19 [INFO] [src.features.target_engineering] Feature engineering completed for target pipeline: shape=(250000, 25)
+2025-12-11 20:26:19 [INFO] [src.features.target_engineering] Starting target engineering pipeline on DataFrame.
+2025-12-11 20:26:19 [INFO] [src.features.target_engineering] Initial shape: 250000 rows, 25 columns.
+2025-12-11 20:26:19 [INFO] [src.features.target_engineering] Creating regression target 'Future_Price_5Y' using price_col='Price_in_Lakhs', city_col='City', property_type_col='Property_Type'.
+2025-12-11 20:26:21 [INFO] [src.features.target_engineering] Creating 'Undervalued' flag for Good_Investment target.
+2025-12-11 20:26:21 [INFO] [src.features.target_engineering] Creating 'Good_Investment' label based on undervaluation and score.
+2025-12-11 20:26:21 [INFO] [src.features.target_engineering] Target engineering completed. Final shape: 250000 rows, 30 columns.
+2025-12-11 20:26:21 [INFO] [src.features.target_engineering] Target engineering completed for pipeline: shape=(250000, 30)
+2025-12-11 20:26:24 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv (rows=250000, cols=30)
+2025-12-11 20:26:24 [INFO] [src.features.target_engineering] Dataset with targets saved to: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:24 [INFO] [__main__] Step 3/6: Creating train/test split...
+2025-12-11 20:26:24 [INFO] [src.data.split_data] Starting data split pipeline using processed-with-targets dataset.
+2025-12-11 20:26:24 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:24 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:25 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-11 20:26:25 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-11 20:26:25 [INFO] [src.data.split_data] Loaded processed-with-targets dataset: shape=(250000, 30)
+2025-12-11 20:26:25 [INFO] [src.data.split_data] Splitting DataFrame into train/test with test_size=0.2, random_state=42, stratify_col='Good_Investment'
+2025-12-11 20:26:25 [INFO] [src.data.split_data] Using column 'Good_Investment' for stratified split.
+2025-12-11 20:26:25 [INFO] [src.data.split_data] Split completed. Train shape=(200000, 30), Test shape=(50000, 30)
+2025-12-11 20:26:28 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\train.csv (rows=200000, cols=30)
+2025-12-11 20:26:29 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\test.csv (rows=50000, cols=30)
+2025-12-11 20:26:29 [INFO] [src.data.split_data] Train set saved to: F:\real_estate_investment_advisor\data\interim\train.csv
+2025-12-11 20:26:29 [INFO] [src.data.split_data] Test set saved to: F:\real_estate_investment_advisor\data\interim\test.csv
+2025-12-11 20:26:29 [INFO] [__main__] Step 4/6: Training classifier...
+2025-12-11 20:26:29 [INFO] [src.models.train_classifier] Starting training process for Good_Investment classifier.
+2025-12-11 20:26:29 [INFO] [src.models.train_classifier] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:29 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:29 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:26:30 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-11 20:26:30 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-11 20:26:30 [INFO] [src.models.train_classifier] Dataset with targets ready: shape=(250000, 30)
+2025-12-11 20:26:30 [INFO] [src.models.train_classifier] Prepared features and target for classification. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-11 20:26:31 [INFO] [src.models.train_classifier] Train/test split completed. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-11 20:26:31 [INFO] [src.models.train_classifier] Building preprocessor. Numeric features=13, Categorical features=12
+2025-12-11 20:26:38 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-11 20:26:38 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_GoodInvestment_Classification
+2025-12-11 20:26:38 [INFO] [src.models.train_classifier] Training classification model: log_reg
+2025-12-11 20:26:38 [INFO] [src.utils.mlflow_utils] Starting MLflow run: log_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier] Classification metrics:
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier]   accuracy: 0.8966
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier]   precision: 0.8640
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier]   recall: 0.8720
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier]   f1: 0.8679
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier]   roc_auc: 0.9667
+2025-12-11 20:27:23 [INFO] [src.models.train_classifier] Classification report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.91      0.91     30507
+           1       0.86      0.87      0.87     19493
+
+    accuracy                           0.90     50000
+   macro avg       0.89      0.89      0.89     50000
+weighted avg       0.90      0.90      0.90     50000
+
+2025-12-11 20:27:37 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-11 20:27:37 [INFO] [src.models.train_classifier] Completed MLflow run for model: log_reg (run_id=31920f859ad1473384bb4e26ffca8ac5)
+2025-12-11 20:27:37 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 31920f859ad1473384bb4e26ffca8ac5
+2025-12-11 20:27:37 [INFO] [src.models.train_classifier] Training classification model: rf_classifier
+2025-12-11 20:27:37 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_classifier in experiment: RealEstate_GoodInvestment_Classification
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier] Classification metrics:
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier]   accuracy: 0.9985
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier]   precision: 1.0000
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier]   recall: 0.9962
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier]   f1: 0.9981
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier]   roc_auc: 0.9999
+2025-12-11 20:31:02 [INFO] [src.models.train_classifier] Classification report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     30507
+           1       1.00      1.00      1.00     19493
+
+    accuracy                           1.00     50000
+   macro avg       1.00      1.00      1.00     50000
+weighted avg       1.00      1.00      1.00     50000
+
+2025-12-11 20:31:11 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-11 20:31:11 [INFO] [src.models.train_classifier] Completed MLflow run for model: rf_classifier (run_id=c5752ba44a4c4c73a12a3572f9b5bc4e)
+2025-12-11 20:31:11 [INFO] [src.utils.mlflow_utils] Finished MLflow run: c5752ba44a4c4c73a12a3572f9b5bc4e
+2025-12-11 20:31:11 [INFO] [src.models.train_classifier] Best classification model: rf_classifier (run_id=c5752ba44a4c4c73a12a3572f9b5bc4e)
+2025-12-11 20:31:11 [INFO] [src.models.train_classifier] Best model metrics:
+model_name                       rf_classifier
+run_id        c5752ba44a4c4c73a12a3572f9b5bc4e
+accuracy                               0.99852
+precision                                  1.0
+recall                                0.996204
+f1                                    0.998098
+roc_auc                               0.999944
+2025-12-11 20:35:42 [INFO] [src.models.train_classifier] Best classifier pipeline refitted on full dataset.
+2025-12-11 20:35:43 [INFO] [src.models.train_classifier] Saved best classifier pipeline to: F:\real_estate_investment_advisor\artifacts\models\classifier_good_investment.pkl
+2025-12-11 20:35:43 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\metrics_summary.json
+2025-12-11 20:35:43 [INFO] [src.models.train_classifier] Classification metrics summary saved to: F:\real_estate_investment_advisor\artifacts\reports\metrics_summary.json
+2025-12-11 20:35:43 [INFO] [__main__] Step 5/6: Training regressor...
+2025-12-11 20:35:43 [INFO] [src.models.train_regressor] Starting training process for Future_Price_5Y regressor.
+2025-12-11 20:35:43 [INFO] [src.models.train_regressor] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:35:43 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:35:43 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-11 20:35:44 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-11 20:35:44 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-11 20:35:44 [INFO] [src.models.train_regressor] Dataset with targets ready for regression: shape=(250000, 30)
+2025-12-11 20:35:44 [INFO] [src.models.train_regressor] Prepared features and target for regression. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-11 20:35:44 [INFO] [src.models.train_regressor] Train/test split completed for regression. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-11 20:35:44 [INFO] [src.models.train_regressor] Building preprocessor for regression. Numeric features=13, Categorical features=12
+2025-12-11 20:35:47 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-11 20:35:47 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_FuturePrice_Regression
+2025-12-11 20:35:47 [INFO] [src.models.train_regressor] Training regression model: lin_reg
+2025-12-11 20:35:47 [INFO] [src.utils.mlflow_utils] Starting MLflow run: lin_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-11 20:36:12 [INFO] [src.models.train_regressor] Regression metrics:
+2025-12-11 20:36:12 [INFO] [src.models.train_regressor]   mae: 7.6747
+2025-12-11 20:36:12 [INFO] [src.models.train_regressor]   rmse: 10.7679
+2025-12-11 20:36:12 [INFO] [src.models.train_regressor]   r2: 0.9970
+2025-12-11 20:36:19 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-11 20:36:19 [INFO] [src.models.train_regressor] Completed MLflow run for model: lin_reg (run_id=2d32ef4020564bb78946acae764c3608)
+2025-12-11 20:36:19 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 2d32ef4020564bb78946acae764c3608
+2025-12-11 20:36:19 [INFO] [src.models.train_regressor] Training regression model: rf_regressor
+2025-12-11 20:36:19 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_regressor in experiment: RealEstate_GoodInvestment_Classification
+2025-12-11 22:07:03 [INFO] [src.models.train_regressor] Regression metrics:
+2025-12-11 22:07:03 [INFO] [src.models.train_regressor]   mae: 0.0858
+2025-12-11 22:07:03 [INFO] [src.models.train_regressor]   rmse: 0.2403
+2025-12-11 22:07:03 [INFO] [src.models.train_regressor]   r2: 1.0000
+2025-12-11 22:08:46 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-11 22:08:46 [INFO] [src.models.train_regressor] Completed MLflow run for model: rf_regressor (run_id=d991be49ab03433c918af5113b51ae10)
+2025-12-11 22:08:46 [INFO] [src.utils.mlflow_utils] Finished MLflow run: d991be49ab03433c918af5113b51ae10
+2025-12-11 22:08:47 [INFO] [src.models.train_regressor] Best regression model: rf_regressor (run_id=d991be49ab03433c918af5113b51ae10)
+2025-12-11 22:08:47 [INFO] [src.models.train_regressor] Best model metrics:
+model_name                        rf_regressor
+run_id        d991be49ab03433c918af5113b51ae10
+mae                                   0.085837
+rmse                                  0.240267
+r2                                    0.999999
+2025-12-12 00:21:33 [INFO] [src.models.train_regressor] Best regressor pipeline refitted on full dataset.
+2025-12-12 00:22:45 [INFO] [src.models.train_regressor] Saved best regressor pipeline to: F:\real_estate_investment_advisor\artifacts\models\regressor_future_price_5y.pkl
+2025-12-12 00:22:46 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\reports\regression_metrics_summary.json
+2025-12-12 00:22:46 [INFO] [src.models.train_regressor] Regression metrics summary saved to: F:\real_estate_investment_advisor\artifacts\reports\regression_metrics_summary.json
+2025-12-12 00:22:46 [INFO] [__main__] Step 6/6: Registering trained models into local registry (if available)...
+2025-12-12 00:22:48 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\metadata.json
+2025-12-12 00:22:48 [INFO] [src.models.registry] Registered local model good_investment_classifier v1 at F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1
+2025-12-12 00:23:17 [INFO] [src.utils.io_utils] Saved JSON to: F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\metadata.json
+2025-12-12 00:23:17 [INFO] [src.models.registry] Registered local model future_price_regressor v1 at F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1
+2025-12-12 00:23:17 [ERROR] [__main__] Failed to save training summary: cannot access local variable 'save_json' where it is not associated with a value
+Traceback (most recent call last):
+  File "F:\real_estate_investment_advisor\src\pipelines\training_pipeline.py", line 227, in run_training_pipeline
+    save_json = save_json  # already imported
+                ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'save_json' where it is not associated with a value
+2025-12-12 00:23:18 [INFO] [__main__] Training pipeline finished.
+2025-12-12 00:23:20 [INFO] [__main__] Pipeline output summary: {'steps': {'preprocessing': {'status': 'completed', 'processed_rows': 250000, 'processed_cols': 23}, 'feature_target_engineering': {'status': 'completed', 'rows': 250000, 'cols': 30}, 'split': {'status': 'completed', 'train_rows': 200000, 'test_rows': 50000}}, 'models': {'classifier': {'status': 'trained', 'model_name': 'rf_classifier', 'run_id': 'c5752ba44a4c4c73a12a3572f9b5bc4e', 'metrics': {'model_name': 'rf_classifier', 'run_id': 'c5752ba44a4c4c73a12a3572f9b5bc4e', 'accuracy': 0.99852, 'precision': 1.0, 'recall': 0.9962037654542656, 'f1': 0.9980982730263158, 'roc_auc': 0.9999440532818181}, 'registered': True, 'registered_path': 'F:\\real_estate_investment_advisor\\artifacts\\models\\classifier_good_investment.pkl'}, 'regressor': {'status': 'trained', 'model_name': 'rf_regressor', 'run_id': 'd991be49ab03433c918af5113b51ae10', 'metrics': {'model_name': 'rf_regressor', 'run_id': 'd991be49ab03433c918af5113b51ae10', 'mae': 0.08583684445018651, 'rmse': 0.24026723873573785, 'r2': 0.9999985262506533}, 'registered': True, 'registered_path': 'F:\\real_estate_investment_advisor\\artifacts\\models\\regressor_future_price_5y.pkl'}}, 'artifacts': {}}
+2025-12-12 00:33:07 [INFO] [__main__] Starting inference_pipeline CLI runner...
+2025-12-12 00:33:07 [INFO] [__main__] Loading inference models (classifier=good_investment_classifier, regressor=future_price_regressor, prefer_registry=True)
+2025-12-12 00:33:07 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\metadata.json
+2025-12-12 00:33:10 [INFO] [src.models.registry] Loaded local model good_investment_classifier v1 from F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\model.pkl
+2025-12-12 00:33:10 [INFO] [src.models.predict] Loaded classifier from registry: good_investment_classifier
+2025-12-12 00:33:10 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\metadata.json
+2025-12-12 00:33:32 [INFO] [src.models.registry] Loaded local model future_price_regressor v1 from F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\model.pkl
+2025-12-12 00:33:32 [INFO] [src.models.predict] Loaded regressor from registry: future_price_regressor
+2025-12-12 00:33:32 [INFO] [__main__] Models loaded: classifier_source=registry:good_investment_classifier regressor_source=registry:future_price_regressor
+2025-12-12 00:33:32 [INFO] [__main__] Loading inference models (classifier=good_investment_classifier, regressor=future_price_regressor, prefer_registry=True)
+2025-12-12 00:33:32 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\metadata.json
+2025-12-12 00:33:34 [INFO] [src.models.registry] Loaded local model good_investment_classifier v1 from F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\model.pkl
+2025-12-12 00:33:34 [INFO] [src.models.predict] Loaded classifier from registry: good_investment_classifier
+2025-12-12 00:33:34 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\metadata.json
+2025-12-12 00:34:20 [INFO] [src.models.registry] Loaded local model future_price_regressor v1 from F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\model.pkl
+2025-12-12 00:34:20 [INFO] [src.models.predict] Loaded regressor from registry: future_price_regressor
+2025-12-12 00:34:21 [INFO] [__main__] Models loaded: classifier_source=registry:good_investment_classifier regressor_source=registry:future_price_regressor
+2025-12-12 00:34:21 [INFO] [__main__] Starting Flask inference server on 0.0.0.0:8000 (debug=False)
+2025-12-12 01:02:58 [INFO] [src.pipelines.inference_pipeline] Loading inference models (classifier=good_investment_classifier, regressor=future_price_regressor, prefer_registry=True)
+2025-12-12 01:02:58 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\metadata.json
+2025-12-12 01:03:00 [INFO] [src.models.registry] Loaded local model good_investment_classifier v1 from F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\model.pkl
+2025-12-12 01:03:00 [INFO] [src.models.predict] Loaded classifier from registry: good_investment_classifier
+2025-12-12 01:03:00 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\metadata.json
+2025-12-12 01:03:33 [INFO] [src.models.registry] Loaded local model future_price_regressor v1 from F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\model.pkl
+2025-12-12 01:03:33 [INFO] [src.models.predict] Loaded regressor from registry: future_price_regressor
+2025-12-12 01:03:33 [INFO] [src.pipelines.inference_pipeline] Models loaded: classifier_source=registry:good_investment_classifier regressor_source=registry:future_price_regressor
+2025-12-12 01:05:26 [INFO] [__main__] Running training pipeline as script...
+2025-12-12 01:05:26 [INFO] [__main__] Starting training pipeline with config: preprocessing=True, targets=True, split=True, classifier=True, regressor=True, register=True
+2025-12-12 01:05:26 [INFO] [__main__] Step 1/6: Running data preprocessing...
+2025-12-12 01:05:26 [INFO] [src.data.preprocess] Running full preprocessing pipeline on RAW dataset.
+2025-12-12 01:05:26 [INFO] [src.data.load_data] Loading RAW dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-12 01:05:26 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv
+2025-12-12 01:05:27 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\raw\india_housing_prices.csv: shape=(250000, 23)
+2025-12-12 01:05:27 [INFO] [src.data.load_data] RAW dataset loaded: shape=(250000, 23)
+2025-12-12 01:05:27 [INFO] [src.data.preprocess] Starting raw DataFrame preprocessing pipeline.
+2025-12-12 01:05:27 [INFO] [src.data.preprocess] Initial shape: 250000 rows, 23 columns.
+2025-12-12 01:05:28 [INFO] [src.data.preprocess] Removed 0 duplicate rows (before=250000, after=250000).
+2025-12-12 01:05:28 [INFO] [src.data.preprocess] Attempting numeric conversion for 12 object columns.
+2025-12-12 01:05:36 [INFO] [src.data.preprocess] No missing values found BEFORE imputation.
+2025-12-12 01:05:36 [INFO] [src.data.preprocess] Imputing missing values for 11 numeric and 12 categorical columns.
+2025-12-12 01:05:36 [INFO] [src.data.preprocess] All missing values have been imputed.
+2025-12-12 01:05:36 [INFO] [src.data.preprocess] Finished preprocessing. Final shape: 250000 rows, 23 columns.
+2025-12-12 01:05:39 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_processed.csv (rows=250000, cols=23)
+2025-12-12 01:05:39 [INFO] [src.data.preprocess] Processed dataset saved to: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-12 01:05:39 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv (rows=23, cols=3)
+2025-12-12 01:05:39 [INFO] [src.data.preprocess] Missing values summary saved to: F:\real_estate_investment_advisor\artifacts\reports\missing_values_summary.csv
+2025-12-12 01:05:39 [INFO] [__main__] Step 2/6: Running feature & target engineering...
+2025-12-12 01:05:39 [INFO] [src.features.target_engineering] Running full feature + target engineering pipeline.
+2025-12-12 01:05:39 [INFO] [src.data.load_data] Loading PROCESSED dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-12 01:05:39 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_processed.csv
+2025-12-12 01:05:40 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_processed.csv: shape=(250000, 23)
+2025-12-12 01:05:40 [INFO] [src.data.load_data] PROCESSED dataset loaded: shape=(250000, 23)
+2025-12-12 01:05:40 [INFO] [src.features.target_engineering] Loaded processed dataset for target engineering: shape=(250000, 23)
+2025-12-12 01:05:40 [INFO] [src.features.build_features] Starting feature engineering pipeline on DataFrame.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] Initial shape: 250000 rows, 23 columns.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] 'Price_per_SqFt' already exists. Skipping creation.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] Creating 'Amenity_Count' from 'Amenities' column.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] Creating 'Infra_Score' from 'Nearby_Schools' and 'Nearby_Hospitals'.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] 'Age_of_Property' already exists. Skipping creation.
+2025-12-12 01:05:40 [INFO] [src.features.build_features] Feature engineering completed. Final shape: 250000 rows, 25 columns.
+2025-12-12 01:05:40 [INFO] [src.features.target_engineering] Feature engineering completed for target pipeline: shape=(250000, 25)
+2025-12-12 01:05:40 [INFO] [src.features.target_engineering] Starting target engineering pipeline on DataFrame.
+2025-12-12 01:05:40 [INFO] [src.features.target_engineering] Initial shape: 250000 rows, 25 columns.
+2025-12-12 01:05:40 [INFO] [src.features.target_engineering] Creating regression target 'Future_Price_5Y' using price_col='Price_in_Lakhs', city_col='City', property_type_col='Property_Type'.
+2025-12-12 01:05:43 [INFO] [src.features.target_engineering] Creating 'Undervalued' flag for Good_Investment target.
+2025-12-12 01:05:43 [INFO] [src.features.target_engineering] Creating 'Good_Investment' label based on undervaluation and score.
+2025-12-12 01:05:43 [INFO] [src.features.target_engineering] Target engineering completed. Final shape: 250000 rows, 30 columns.
+2025-12-12 01:05:43 [INFO] [src.features.target_engineering] Target engineering completed for pipeline: shape=(250000, 30)
+2025-12-12 01:05:46 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv (rows=250000, cols=30)
+2025-12-12 01:05:46 [INFO] [src.features.target_engineering] Dataset with targets saved to: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:46 [INFO] [__main__] Step 3/6: Creating train/test split...
+2025-12-12 01:05:46 [INFO] [src.data.split_data] Starting data split pipeline using processed-with-targets dataset.
+2025-12-12 01:05:46 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:46 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:47 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-12 01:05:47 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-12 01:05:47 [INFO] [src.data.split_data] Loaded processed-with-targets dataset: shape=(250000, 30)
+2025-12-12 01:05:47 [INFO] [src.data.split_data] Splitting DataFrame into train/test with test_size=0.2, random_state=42, stratify_col='Good_Investment'
+2025-12-12 01:05:47 [INFO] [src.data.split_data] Using column 'Good_Investment' for stratified split.
+2025-12-12 01:05:47 [INFO] [src.data.split_data] Split completed. Train shape=(200000, 30), Test shape=(50000, 30)
+2025-12-12 01:05:49 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\train.csv (rows=200000, cols=30)
+2025-12-12 01:05:50 [INFO] [src.utils.io_utils] Saved DataFrame to CSV: F:\real_estate_investment_advisor\data\interim\test.csv (rows=50000, cols=30)
+2025-12-12 01:05:50 [INFO] [src.data.split_data] Train set saved to: F:\real_estate_investment_advisor\data\interim\train.csv
+2025-12-12 01:05:50 [INFO] [src.data.split_data] Test set saved to: F:\real_estate_investment_advisor\data\interim\test.csv
+2025-12-12 01:05:50 [INFO] [__main__] Step 4/6: Training classifier...
+2025-12-12 01:05:50 [INFO] [src.models.train_classifier] Starting training process for Good_Investment classifier.
+2025-12-12 01:05:50 [INFO] [src.models.train_classifier] Found existing processed-with-targets dataset at: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:50 [INFO] [src.data.load_data] Loading PROCESSED+TARGETS dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:50 [INFO] [src.data.load_data] Loading dataset from: F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv
+2025-12-12 01:05:51 [INFO] [src.data.load_data] Dataset loaded from F:\real_estate_investment_advisor\data\processed\housing_with_targets.csv: shape=(250000, 30)
+2025-12-12 01:05:51 [INFO] [src.data.load_data] PROCESSED+TARGETS dataset loaded: shape=(250000, 30)
+2025-12-12 01:05:51 [INFO] [src.models.train_classifier] Dataset with targets ready: shape=(250000, 30)
+2025-12-12 01:05:51 [INFO] [src.models.train_classifier] Prepared features and target for classification. X shape=(250000, 25), y shape=(250000,), num_features=25
+2025-12-12 01:05:51 [INFO] [src.models.train_classifier] Train/test split completed. X_train=(200000, 25), X_test=(50000, 25)
+2025-12-12 01:05:51 [INFO] [src.models.train_classifier] Building preprocessor. Numeric features=13, Categorical features=12
+2025-12-12 01:05:55 [INFO] [src.utils.mlflow_utils] MLflow tracking URI set to: file:///F:/real_estate_investment_advisor/mlruns
+2025-12-12 01:05:55 [INFO] [src.utils.mlflow_utils] MLflow experiment set to: RealEstate_GoodInvestment_Classification
+2025-12-12 01:05:55 [INFO] [src.models.train_classifier] Training classification model: log_reg
+2025-12-12 01:05:56 [INFO] [src.utils.mlflow_utils] Starting MLflow run: log_reg in experiment: RealEstate_GoodInvestment_Classification
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier] Classification metrics:
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier]   accuracy: 0.8966
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier]   precision: 0.8640
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier]   recall: 0.8720
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier]   f1: 0.8679
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier]   roc_auc: 0.9667
+2025-12-12 01:06:40 [INFO] [src.models.train_classifier] Classification report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.91      0.91     30507
+           1       0.86      0.87      0.87     19493
+
+    accuracy                           0.90     50000
+   macro avg       0.89      0.89      0.89     50000
+weighted avg       0.90      0.90      0.90     50000
+
+2025-12-12 01:06:54 [INFO] [src.utils.mlflow_utils] Logged sklearn model to MLflow (artifact_path='model', registered_model_name='None')
+2025-12-12 01:06:54 [INFO] [src.models.train_classifier] Completed MLflow run for model: log_reg (run_id=3826ef2f7b514f0baa4ca20d1ba98bff)
+2025-12-12 01:06:54 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 3826ef2f7b514f0baa4ca20d1ba98bff
+2025-12-12 01:06:54 [INFO] [src.models.train_classifier] Training classification model: rf_classifier
+2025-12-12 01:06:54 [INFO] [src.utils.mlflow_utils] Starting MLflow run: rf_classifier in experiment: RealEstate_GoodInvestment_Classification
+2025-12-12 01:07:33 [INFO] [src.utils.mlflow_utils] Finished MLflow run: 11557fdfe2d249e894e7b6c2c1b57fac
+2025-12-12 01:09:26 [INFO] [src.pipelines.inference_pipeline] Loading inference models (classifier=good_investment_classifier, regressor=future_price_regressor, prefer_registry=True)
+2025-12-12 01:09:26 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\metadata.json
+2025-12-12 01:09:28 [INFO] [src.models.registry] Loaded local model good_investment_classifier v1 from F:\real_estate_investment_advisor\artifacts\models\good_investment_classifier\v1\model.pkl
+2025-12-12 01:09:28 [INFO] [src.models.predict] Loaded classifier from registry: good_investment_classifier
+2025-12-12 01:09:28 [INFO] [src.utils.io_utils] Loaded JSON from: F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\metadata.json
+2025-12-12 01:09:52 [INFO] [src.models.registry] Loaded local model future_price_regressor v1 from F:\real_estate_investment_advisor\artifacts\models\future_price_regressor\v1\model.pkl
+2025-12-12 01:09:52 [INFO] [src.models.predict] Loaded regressor from registry: future_price_regressor
+2025-12-12 01:09:52 [INFO] [src.pipelines.inference_pipeline] Models loaded: classifier_source=registry:good_investment_classifier regressor_source=registry:future_price_regressor

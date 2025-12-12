@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/173415413215203109/93e8284ad625401489455603e9da6fda/artifacts
+end_time: 1765208614166
+entry_point_name: ''
+experiment_id: '173415413215203109'
+lifecycle_stage: active
+run_id: 93e8284ad625401489455603e9da6fda
+run_name: rf_classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765208143982
+status: 3
+tags: []
+user_id: root

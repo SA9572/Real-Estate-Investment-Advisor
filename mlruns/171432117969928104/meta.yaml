@@ -1,0 +1,6 @@
+artifact_location: file:///content/mlruns/171432117969928104
+creation_time: 1765209296956
+experiment_id: '171432117969928104'
+last_update_time: 1765209296956
+lifecycle_stage: active
+name: RealEstate_FuturePrice_Regression

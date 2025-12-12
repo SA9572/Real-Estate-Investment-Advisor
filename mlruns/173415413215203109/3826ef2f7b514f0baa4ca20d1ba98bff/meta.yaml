@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/173415413215203109/3826ef2f7b514f0baa4ca20d1ba98bff/artifacts
+end_time: 1765481814692
+entry_point_name: ''
+experiment_id: '173415413215203109'
+lifecycle_stage: active
+run_id: 3826ef2f7b514f0baa4ca20d1ba98bff
+run_name: log_reg
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765481759184
+status: 3
+tags: []
+user_id: LENOVO

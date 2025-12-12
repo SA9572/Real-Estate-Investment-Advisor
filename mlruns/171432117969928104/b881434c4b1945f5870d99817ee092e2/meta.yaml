@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/171432117969928104/b881434c4b1945f5870d99817ee092e2/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '171432117969928104'
+lifecycle_stage: active
+run_id: b881434c4b1945f5870d99817ee092e2
+run_name: rf_regressor
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765289020427
+status: 1
+tags: []
+user_id: LENOVO
