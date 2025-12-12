@@ -1,0 +1,28 @@
+<!-- app/templates/explore.html -->
+{% extends "base.html" %} {% block title %}Explore Visualizations{% endblock %}
+{% block content %}
+<h2>Exploratory Visualizations</h2>
+<p>
+  Below are plots generated from the processed dataset (most recent saved
+  images).
+</p>
+
+{% if plots %}
+<div class="row">
+  {% for p in plots %}
+  <div class="col-md-6 mb-4">
+    <div class="card shadow-sm">
+      <img class="card-img-top" src="{{ p }}" alt="plot" />
+      <div class="card-body">
+        <p class="card-text">{{ p.split('/')[-1] }}</p>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="alert alert-info">
+  No plots found. Run training pipeline or call the EDA utilities to produce
+  plots in <code>artifacts/plots</code>.
+</div>
+{% endif %} {% endblock %}
